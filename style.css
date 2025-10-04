@@ -1,0 +1,35 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+section {
+  min-height: 60vh;
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 123, 255, 0.3);
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.btn-primary, .btn-outline-primary:hover {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  border: none;
+}
+
+.btn-outline-primary {
+  border: 1px solid #007bff;
+}
+
+footer {
+  border-top: 1px solid #222;
+}
